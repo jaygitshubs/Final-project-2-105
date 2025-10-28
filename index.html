@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery list Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+   <h1> Grocery List Manager</h1>
+
+   <div class="add-item-section">
+       <input type="text" id="newItemInput" placeholder="Enter new grocery item">
+       <button id="addItemBtn">Add Item</button>
+   </div>
+
+   <div class="filter-buttons">
+    <button id="showAllBtn" class="filter-btn active">Show All</button>
+    <button id="showPendingBtn" class="filter-btn">Items to Buy</button>
+    <button id="showPurchasedBtn" class="filter-btn">Purchased Items</button>
+   </div>
+
+
+
+
+   <div class="counter">
+       <span id ="itemsCounter">Total: 0 items</span>
+   </div>
+
+   <ul id="groceryList" class="grocery-list">
+   </ul>
+
+   <div id="emptyMessage" class="empty-message">
+    <p> Your grocery list is empty. Add some items to get started!</p>
+    </div>
+   </div>
+   <script src="list.js"></script>
+</body>
+</html>
